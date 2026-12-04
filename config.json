@@ -1,0 +1,38 @@
+{
+  "timezone": "America/New_York",
+  "slots": [
+    "08:30",
+    "12:15",
+    "19:45"
+  ],
+  "per_day": 2,
+  "min_lead_minutes": 90,
+  "max_days_out_warning": 30,
+  "disclosure": "#ad",
+  "disclosure_match": [
+    "#ad",
+    "#affiliate",
+    "commission"
+  ],
+  "similar_phrases": [
+    "similar",
+    "get the look",
+    "shop the look",
+    "look for less",
+    "dupe"
+  ],
+  "amazon_tag": "gracelangton-20",
+  "media_base_url": "https://raw.githubusercontent.com/bixrate/pins/main/images",
+  "boards": [
+    "y2k outfit ideas",
+    "vintage outfit ideas",
+    "thrift outfit ideas",
+    "y2k leather jacket outfits",
+    "vintage fur coat outfits",
+    "y2k bags",
+    "perfume that smells expensive",
+    "sephora favorites"
+  ],
+  "pinterest_account": "bixrate",
+  "disclosure_within_chars": 40
+}
